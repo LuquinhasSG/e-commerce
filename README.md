@@ -6,8 +6,10 @@
 # Introdução
 O projeto é um sistema web em PHP com a estrutura MVC que tem como objetivo exibir produtos em um grid, permitir a exclusão, edição e adição de produtos, e realizar a autenticação de usuários através do Firebase Authentication. O banco de dados utilizado é o Firestore do Firebase, que é um banco de dados NoSQL. Para o gerenciamento de dependências, o projeto utiliza o Composer. Além disso, é necessário instalar a extensão grpc do PHP para realizar a conexão com o Firebase. Na documentação abaixo, você encontrará todas as informações necessárias para realizar a instalação e configuração do projeto.
 
+<!--
 # Tutorial de instalação em vídeo
 https://user-images.githubusercontent.com/55420795/230796932-f122e8b3-b007-4779-bb36-d714b32a70ff.mp4
+ -->
 
 # Pré-requisitos
 Infelizmente, a equipe de desenvolvimento do gRPC não oferece mais arquivos pré-compilados da extensão para Windows desde a versão 1.43.0 (que é para PHP 8.1), parece que o PHP vem sendo esquecido com o tempo, por esse motivo para rodarmos o projeto vamos precisar do PHP 8.1, atualmente as versões mais atualizadas do xampp vem com php 8.2, que não será compatível com o gRPC, então neste caso precisamos baixar uma versão anterior do xampp, o link está disponível abaixo.
